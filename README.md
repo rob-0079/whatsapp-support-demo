@@ -14,7 +14,7 @@ An interactive demo of a support process for the WhatsApp API. Five sample ticke
 | Payment problem | 131042 | No valid payment method |
 | Missing information in template | 132000 | Fewer values sent than the template expects |
 
-Each ticket includes the checks, the steps to fix it and a plain-language reply to the client. The page is available in English, Portuguese and Spanish.
+Each ticket includes the checks, the steps to fix it and a plain-language reply to the client. The results panel shows SLA, resolved cases, cases on hold and median first response, with a sample SLA target. The page is available in English, Portuguese and Spanish.
 
 ## How to open it
 
